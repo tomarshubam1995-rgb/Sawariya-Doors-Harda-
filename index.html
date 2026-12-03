@@ -1,1 +1,365 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sawariya Doors Harda | हर घर की पसंद, हरदा का विश्वास।</title>
+  <style>
+    :root {
+      --primary: #5c2d16;
+      --primary-dark: #3b1a0b;
+      --accent: #d97706;
+      --whatsapp: #16a34a;
+      --bg: #faf7f5;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+    }
 
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Devanagari", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+      color: #ffffff;
+      padding: 30px 18px 36px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 1.85rem;
+      letter-spacing: 0.5px;
+      margin-bottom: 6px;
+    }
+
+    .tagline {
+      color: #fde68a;
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .sub-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.14);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 16px 42px;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      margin-top: -20px;
+      margin-bottom: 26px;
+    }
+
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      padding: 12px 18px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.94rem;
+      text-align: center;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-whatsapp {
+      background-color: var(--whatsapp);
+      color: #ffffff;
+    }
+
+    .btn-call {
+      background-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-outline {
+      background-color: #ffffff;
+      color: var(--primary);
+      border: 1px solid var(--primary);
+    }
+
+    .section-title {
+      font-size: 1.25rem;
+      color: var(--primary);
+      margin: 26px 0 14px;
+      border-left: 4px solid var(--accent);
+      padding-left: 10px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    }
+
+    .card h3 {
+      color: var(--primary);
+      font-size: 1.04rem;
+      margin-bottom: 6px;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.91rem;
+    }
+
+    .badge-new {
+      display: inline-block;
+      background: #fef3c7;
+      color: #92400e;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+      margin-left: 6px;
+      vertical-align: middle;
+    }
+
+    .features-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+    }
+
+    .features-list li {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 0.94rem;
+    }
+
+    .form-box, .contact-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+      margin-top: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    label {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 600;
+      margin-bottom: 5px;
+      color: var(--text);
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-family: inherit;
+      background: #ffffff;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 75px;
+    }
+
+    .contact-box p {
+      margin-bottom: 8px;
+      font-size: 0.95rem;
+    }
+
+    .contact-box a {
+      color: var(--primary);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      padding: 20px 16px 32px;
+      border-top: 1px solid var(--border);
+      background: #ffffff;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>SAWARIYA DOORS HARDA</h1>
+    <div class="tagline">हर घर की पसंद, हरदा का विश्वास।</div>
+    <div class="sub-badge">होलसेल एवं रिटेल डोर निर्माता (Door Manufacturer)</div>
+  </header>
+
+  <main class="container">
+    <div class="cta-row">
+      <a class="btn btn-whatsapp" href="https://wa.me/c/918889011184" target="_blank" rel="noopener">
+        WhatsApp कैटलॉग देखें
+      </a>
+      <a class="btn btn-call" href="tel:8889011184">
+        कॉल करें: 8889011184
+      </a>
+      <a class="btn btn-outline" href="tel:7803009448">
+        ऑफिस: 7803009448
+      </a>
+    </div>
+
+    <h2 class="section-title">हमारे प्रमुख उत्पाद</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Sunmica Doors</h3>
+        <p>One & Only Sunmica Doors — आकर्षक फिनिश, बेहतरीन मजबूती और प्रीमियम लुक में उपलब्ध।</p>
+      </div>
+      <div class="card">
+        <h3>WPC Doors</h3>
+        <p>100% पानी और दीमक से सुरक्षा के लिए मजबूत व लंबे समय तक चलने वाले दरवाज़े।</p>
+      </div>
+      <div class="card">
+        <h3>Chemical Doors</h3>
+        <p>उच्च गुणवत्ता वाले रेज़िन से निर्मित, टिकाऊ और मजबूत फिनिशिंग वाले दरवाज़े।</p>
+      </div>
+      <div class="card">
+        <h3>PVC Doors</h3>
+        <p>बाथरूम, किचन और नमी वाली जगहों के लिए हल्के, मजबूत और किफायती दरवाज़े।</p>
+      </div>
+      <div class="card">
+        <h3>Texture & Designer Doors</h3>
+        <p>आधुनिक घरों और इंटीरियर के लिए खास उभरे हुए टेक्सचर और आकर्षक डिज़ाइनर दरवाज़े।</p>
+      </div>
+      <div class="card">
+        <h3>Digital, Glossy & Matt Doors</h3>
+        <p>हाई-ग्लॉस, मैट फिनिश और आधुनिक डिजिटल प्रिंट डिज़ाइन्स की विस्तृत रेंज।</p>
+      </div>
+      <div class="card">
+        <h3>Flush Doors</h3>
+        <p>मजबूत कोर और समतल फिनिश के साथ आवासीय व कमर्शियल उपयोग के लिए उपयुक्त।</p>
+      </div>
+      <div class="card">
+        <h3>Red Oxide Doors <span class="badge-new">NEW</span></h3>
+        <p>विशेष सुरक्षा कोटिंग और मजबूती के साथ तैयार नया प्रोडक्ट विकल्प।</p>
+      </div>
+    </div>
+
+    <h2 class="section-title">हमारी विशेषताएँ</h2>
+    <ul class="features-list">
+      <li>✓ बेहतरीन क्वालिटी और मजबूत निर्माण</li>
+      <li>✓ आधुनिक, डिजिटल और आकर्षक डिज़ाइन</li>
+      <li>✓ पानी और दीमक से सुरक्षा</li>
+      <li>✓ होलसेल एवं रिटेल दोनों में उचित कीमत</li>
+    </ul>
+
+    <h2 class="section-title">त्वरित ऑर्डर / रेट इंक्वायरी (WhatsApp)</h2>
+    <div class="form-box">
+      <form id="inquiryForm">
+        <div class="form-grid">
+          <div>
+            <label for="custName">आपका नाम / फर्म का नाम</label>
+            <input type="text" id="custName" placeholder="उदा. राजेश शर्मा" required />
+          </div>
+          <div>
+            <label for="orderType">ऑर्डर का प्रकार</label>
+            <select id="orderType">
+              <option value="रिटेल (घर के लिए)">रिटेल (घर के लिए)</option>
+              <option value="होलसेल / बिल्डर / कॉन्ट्रैक्टर">होलसेल / बिल्डर / कॉन्ट्रैक्टर</option>
+            </select>
+          </div>
+          <div>
+            <label for="doorCategory">दरवाज़े का प्रकार चुनें</label>
+            <select id="doorCategory">
+              <option value="Sunmica Doors">Sunmica Doors</option>
+              <option value="WPC Doors">WPC Doors</option>
+              <option value="Chemical Doors">Chemical Doors</option>
+              <option value="PVC Doors">PVC Doors</option>
+              <option value="Texture & Designer Doors">Texture & Designer Doors</option>
+              <option value="Digital / Glossy / Matt Doors">Digital / Glossy / Matt Doors</option>
+              <option value="Flush Doors">Flush Doors</option>
+              <option value="Red Oxide Doors">Red Oxide Doors</option>
+            </select>
+          </div>
+          <div>
+            <label for="doorQty">अनुमानित संख्या / साइज</label>
+            <input type="text" id="doorQty" placeholder="उदा. 5 पीस (36x81 इंच)" />
+          </div>
+        </div>
+        <div style="margin-bottom: 14px;">
+          <label for="custNote">अतिरिक्त जानकारी या पता (वैकल्पिक)</label>
+          <textarea id="custNote" placeholder="डिज़ाइन या डिलीवरी लोकेशन लिखें..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-whatsapp" style="width: 100%;">
+          WhatsApp पर रेट और जानकारी पूछें
+        </button>
+      </form>
+    </div>
+
+    <h2 class="section-title">संपर्क और शॉप का पता</h2>
+    <div class="contact-box">
+      <p><strong>शॉप / फैक्ट्री पता:</strong> छीपनर रोड, ज्योति कंस्ट्रक्शन के सामने, हरदा (म.प्र.)</p>
+      <p><strong>मोबाइल / WhatsApp:</strong> <a href="tel:8889011184">8889011184</a></p>
+      <p><strong>ऑफिस नंबर:</strong> <a href="tel:7803009448">7803009448</a></p>
+      <p><strong>Instagram:</strong> <a href="https://instagram.com/Sawariyadoorsharda" target="_blank" rel="noopener">@Sawariyadoorsharda</a></p>
+    </div>
+  </main>
+
+  <footer>
+    SAWARIYA DOORS HARDA — हर घर की पसंद, हरदा का विश्वास।
+  </footer>
+
+  <script>
+    document.getElementById("inquiryForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      var name = document.getElementById("custName").value.trim();
+      var orderType = document.getElementById("orderType").value;
+      var category = document.getElementById("doorCategory").value;
+      var qty = document.getElementById("doorQty").value.trim() || "जानकारी चाहिए";
+      var note = document.getElementById("custNote").value.trim() || "-";
+
+      var message =
+        "नमस्ते SAWARIYA DOORS HARDA,%0A" +
+        "*नाम:* " + encodeURIComponent(name) + "%0A" +
+        "*ऑर्डर प्रकार:* " + encodeURIComponent(orderType) + "%0A" +
+        "*दरवाज़ा:* " + encodeURIComponent(category) + "%0A" +
+        "*मात्रा / साइज:* " + encodeURIComponent(qty) + "%0A" +
+        "*विवरण:* " + encodeURIComponent(note);
+
+      window.open("https://wa.me/918889011184?text=" + message, "_blank");
+    });
+  </script>
+</body>
+</html>
